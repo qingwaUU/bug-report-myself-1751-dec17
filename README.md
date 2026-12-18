@@ -1,4 +1,4 @@
-# Still Using It as a Doorstop
+# My Workout Was in the Parking Lot
 
 [![make.fun bounty](https://make.fun/badge/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b.svg)](https://make.fun/bounty/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b)
 [![rank](https://make.fun/badge/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b/qingwaUU/bug-report-myself-1751-dec17/rank.svg)](https://make.fun/bounty/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b)
@@ -10,24 +10,30 @@ is obviously the one at fault.
 
 ## The entry
 
-> Bug: library app keeps fining me for the book I'm still using as a doorstop
+> Bug: location app told my wife my workout was sitting in the gym parking lot
 
-75 / 200 characters.
+76 / 200 characters.
 
 ## Why it works
 
-- **It sounds like a real ticket.** "Bug:" plus a complaint about repeated
-  fines sets up the expectation of a software failure.
-- **The blame flips without any explanation.** The book was never returned
-  because it was promoted to furniture, and the reporter wants support to
-  overrule the consequences; the fine is the one thing working as intended.
-- **"Still" tells the whole story.** The arrangement is ongoing, the
-  reporter knows it, and propping the door open apparently outranks the
-  due date every single day.
-- **The turn is the last word.** "Doorstop" arrives at the very end, so the
-  laugh lands in one breath with nothing after it to dilute it.
-- **No tech knowledge needed.** A library book, a fine, and a door are
-  familiar to any reader, not just people who file bug reports.
+- **It sounds like a real ticket.** "Bug:" plus a complaint that an app
+  reported his whereabouts to his wife sets up the expectation of a
+  privacy failure.
+- **The blame flips without any explanation.** The workout was spent
+  sitting in the gym parking lot; he drove there, never went in, and
+  the app is the one witness that told the truth.
+- **There is a human witness.** Nobody saw the fake workout until the
+  location history testified, and now he has to explain the parking
+  lot to his wife.
+- **The turn is the last words.** "Gym parking lot" arrives at the very
+  end, and "sitting" does the quiet damage: the workout was sedentary.
+- **No tech knowledge needed.** A location app, a wife, and a gym car
+  park are familiar to any reader, not just people who file bug reports.
+
+This is the second attempt in this repository: the first line, about a
+library book still serving as a doorstop, ranked mid-field in round one,
+so this attempt changes the mechanism entirely -- the software exposes
+the reporter to another person -- instead of polishing the same gag.
 
 ## How to run
 
