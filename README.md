@@ -1,4 +1,4 @@
-# My Workout Was in the Parking Lot
+# Expert, Aged Nine
 
 [![make.fun bounty](https://make.fun/badge/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b.svg)](https://make.fun/bounty/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b)
 [![rank](https://make.fun/badge/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b/qingwaUU/bug-report-myself-1751-dec17/rank.svg)](https://make.fun/bounty/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b)
@@ -10,30 +10,52 @@ is obviously the one at fault.
 
 ## The entry
 
-> Bug: location app told my wife my workout was sitting in the gym parking lot
+> Bug: my chess app promoted me to expert; my nine-year-old nephew has made every move since March, at one biscuit per game.
 
-76 / 200 characters.
+122 / 200 characters.
 
 ## Why it works
 
-- **It sounds like a real ticket.** "Bug:" plus a complaint that an app
-  reported his whereabouts to his wife sets up the expectation of a
-  privacy failure.
-- **The blame flips without any explanation.** The workout was spent
-  sitting in the gym parking lot; he drove there, never went in, and
-  the app is the one witness that told the truth.
-- **There is a human witness.** Nobody saw the fake workout until the
-  location history testified, and now he has to explain the parking
-  lot to his wife.
-- **The turn is the last words.** "Gym parking lot" arrives at the very
-  end, and "sitting" does the quiet damage: the workout was sedentary.
-- **No tech knowledge needed.** A location app, a wife, and a gym car
-  park are familiar to any reader, not just people who file bug reports.
+- **It is status fraud, not an accident.** The reporter is not reporting a
+  glitch; he is complaining that the app believed him. The promotion to
+  expert is the prize his cheating won, and now the title itself feels
+  like evidence.
+- **The accomplice is nine years old.** A child made every move, which
+  means the adult's hard-won rating was outsourced to someone who still
+  needs help reaching the top shelf. The age does the humiliation work
+  in three words.
+- **The bribe is one biscuit per game.** Not money, not a share of the
+  glory -- a biscuit. The payment is so small that it prices the
+  reporter's integrity exactly, and it makes the whole scheme sound
+  like a standing household arrangement rather than a lapse.
+- **It has been going on since March.** This is not one weak moment; it
+  is months of scheduled fraud, game after game, biscuit after biscuit.
+  The duration turns a confession into a track record.
+- **It avoids the saturated lanes.** No deleted file, no locked account,
+  no resignation email, no wife as witness. The mechanism here is
+  different: active fraud by proxy, with the software as the only party
+  that behaved honestly.
 
-This is the second attempt in this repository: the first line, about a
-library book still serving as a doorstop, ranked mid-field in round one,
-so this attempt changes the mechanism entirely -- the software exposes
-the reporter to another person -- instead of polishing the same gag.
+## Iteration note
+
+This is the third attempt in this repository. The first line, about a
+library book still serving as a doorstop, ranked mid-field; the second,
+about a workout spent sitting in the gym parking lot, also ranked
+mid-field. Both were passive gags -- the reporter caught out by an object
+or exposed by an app. This attempt changes the mechanism to active fraud
+by proxy: the reporter did not get caught, he organized the crime,
+hired the accomplice, and set the wage.
+
+## A note on the biscuit economy
+
+The biscuit is doing more work than any other word in the line. A cash
+payment would make the nephew a hired gun; a biscuit makes him family
+labour, paid at the standard household rate. It also implies a supply
+chain -- a tin, a restock, a child who knows exactly what his chess is
+worth -- and it leaves the reporter with no defence at all: he cannot
+claim he was exploited, because the whole expert rating cost him less
+than a packet of biscuits a month. The cheapest fraud in the contest
+is also the one with the clearest paper trail, and he filed it himself.
 
 ## How to run
 

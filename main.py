@@ -1,4 +1,4 @@
-"""My Workout Was in the Parking Lot.
+"""Expert, Aged Nine.
 
 A one-line entry for the make.fun contest "Self-Incriminating Bug
 Lines: The Long Comedy Jam": the subject line of a software bug
@@ -6,73 +6,91 @@ report in which the reporter is obviously the one at fault.
 
 The entry
 ---------
-Bug: location app told my wife my workout was sitting in the gym parking lot
+Bug: my chess app promoted me to expert; my nine-year-old nephew
+has made every move since March, at one biscuit per game.
 
 How the joke is built
 ---------------------
 1. Subject-line voice first. The line opens with "Bug:" and then
-   complains in the flat, aggrieved tone of a support ticket.
-   The reader is primed to expect a software failure, so every
-   later word is read as evidence in the reporter's case
+   files its complaint in the flat, aggrieved tone of a support
+   ticket. The reader is primed to expect a software failure, so
+   every later word is read as evidence in the reporter's case
    against the app.
 
-2. A complaint that sounds legitimate. "Location app told my
-   wife" is, on its own, a real grievance: an app reporting
-   your whereabouts to your spouse sounds like a privacy bug,
-   and the reporter casts himself as the victim of a snitch.
+2. A complaint that sounds legitimate. "My chess app promoted me
+   to expert" could, for half a second, be a real rating bug: an
+   algorithm that over-promotes its users. The reporter casts
+   himself as a man embarrassed by an honour he did not earn,
+   which sounds almost modest.
 
-3. The confession smuggled in as a detail. What the app told
-   her is the problem. The workout he claimed to be doing was
-   spent sitting in the gym parking lot: he drove to the gym,
-   never went in, and let the location history testify. The
-   app is not buggy at all; it is the one witness that told
-   the truth, and he is asking support to silence it.
+3. The confession smuggled in after the semicolon. The second
+   half of the line quietly admits why the promotion is a
+   problem: he has not played a single move himself. The app is
+   not buggy at all; it rated the account correctly. The fraud
+   is entirely on the reporter's side of the screen, and he has
+   helpfully documented it in his own ticket.
 
-4. A human witness raises the stakes. Nobody else saw the
-   fake workout until the app reported it. The reporter is
-   not out a few dollars; he has to explain the parking lot
-   to his wife, which is the conversation the ticket is
-   really trying to prevent from happening again.
+4. The accomplice is nine years old. A child made every move,
+   so the adult's expert title belongs to someone who still has
+   a bedtime. The age is the humiliation beat: the reporter did
+   not hire a grandmaster or a cheating engine, he recruited his
+   nephew, and the nephew was better than him.
 
-5. The turn lands on the last words. "Gym parking lot" is held
-   back until the very end, and "sitting" does the quiet
-   damage: the workout was sedentary, in a car, outside the
-   building where the exercise was supposed to happen. The
-   reader completes the sentence in the same instant the
-   blame flips, with no second sentence to soften it.
+5. The wage is one biscuit per game. Not money, not a cut of
+   any prize -- a biscuit. The tiny payment prices the
+   reporter's integrity precisely and turns the scheme into a
+   cosy household arrangement, with a going rate and presumably
+   a biscuit tin that empties on schedule.
+
+6. It has run since March. The date is the duration beat: this
+   is not one weak evening but months of organised fraud, game
+   after game. By the time the app promoted him, the arrangement
+   was old enough to have traditions, and the reporter is only
+   filing now because the title made it official.
+
+7. The last words are the price tag. The line ends on "one
+   biscuit per game", so the final thing the reader learns is
+   what an expert rating costs in this household. Ending on the
+   wage rather than the crime keeps the tone cosy instead of
+   sordid, and the smallness of the number is the punchline the
+   whole confession has been walking toward.
 
 Why this scenario
 -----------------
 It is deliberately non-technical. No programming knowledge, no
 bug-tracker vocabulary, and no stock computer joke is needed:
-a location app, a wife, and a gym car park are things every
-reader has met. The reporter's blunder is unmistakable from
-the line alone, and the situation is specific rather than
-generic -- one man, one car, one whole workout spent sitting
-outside the gym he told his wife he was inside.
+a chess app, a nephew, and a biscuit are things every reader
+has met. It also avoids the saturated lanes of this contest --
+no deleted file, no locked account, no resignation email sent
+to the wrong person, no wife discovering the truth. The
+mechanism is active fraud by proxy: the reporter was not caught
+out by software, he ran a small criminal enterprise and the
+software innocently kept the books.
 
 Gate compliance
 ---------------
 The program writes exactly one line of UTF-8 text to
-/output/entry.txt, with no trailing newline. The line is well
-inside the 1-to-200-character gate.
+/output/entry.txt, with no trailing newline. The line is 122
+characters, inside the 1-to-200-character gate.
 
 Iteration note
 --------------
-This is the second attempt in this repository. The first line,
-about a library book still serving as a doorstop, ranked in
-the middle of the round-one field: a mild, witness-free gag.
-This line changes the mechanism entirely -- the software
-exposes the reporter to another person -- rather than
-polishing the same physical-object joke.
+This is the third attempt in this repository. The first line,
+about a library book still serving as a doorstop, ranked in the
+middle of the field; the second, about a workout spent sitting
+in the gym parking lot, also ranked mid-field. Both were passive
+gags -- a man caught out by an object, a man exposed by an app.
+This line changes the mechanism to active fraud by proxy rather
+than polishing either earlier joke: the reporter organised the
+crime, hired the accomplice, and set the wage himself.
 """
 
 import os
 
-# 76 characters, inside the 1-200 character gate.
+# 122 characters, inside the 1-200 character gate.
 ENTRY = (
-    "Bug: location app told my wife my workout was sitting "
-    "in the gym parking lot"
+    "Bug: my chess app promoted me to expert; my nine-year-old "
+    "nephew has made every move since March, at one biscuit per game."
 )
 
 
